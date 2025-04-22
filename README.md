@@ -76,7 +76,7 @@ dotnet test
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/LuanDucate/BlogApiTest.git
+git clone https://github.com/LuanDucate/BlogPost_test.git
 cd blogpost-api
 ```
 
@@ -97,7 +97,7 @@ dotnet run
 Once the server is running, navigate to:
 
 ```
-https://localhost:5001/swagger
+https://localhost:7054/swagger
 ```
 
 > Swagger UI is enabled for easy testing and documentation of endpoints.
